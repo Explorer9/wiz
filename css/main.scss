@@ -827,6 +827,17 @@ h1, h2, h3, p {
   background: var(--tag-bg);
 }
 
+.action-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 13px;
+  border-radius: 999px;
+  border: 1px dashed var(--border-strong);
+  font-family: var(--mono);
+  font-size: 11.5px;
+  color: var(--text-soft);
+}
+
 /* Wide Vibe Card */
 .vibe-card--wide {
   grid-column: 1 / -1;
