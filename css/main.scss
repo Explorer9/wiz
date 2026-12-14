@@ -1196,11 +1196,36 @@ h1, h2, h3, p {
 
 @media (max-width: 720px) {
   .site-header {
-    padding: 12px 14px;
+    padding: 10px 14px;
+  }
+
+  .header-inner {
+    flex-wrap: wrap;
+    border-radius: 20px;
+    padding: 10px 12px;
+    gap: 10px;
   }
 
   .site-nav {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+    gap: 4px;
+  }
+
+  .site-nav::-webkit-scrollbar {
     display: none;
+  }
+
+  .site-nav a {
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-size: 13px;
+    padding: 6px 10px;
   }
 
   #main-content {
