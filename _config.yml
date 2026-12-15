@@ -1,8 +1,8 @@
 # Site settings
 title: 'Prabhu Cheedalla — Data Scientist, GenAI & Vibe Builder'
 description: 'Data Scientist at Regions Bank building enterprise GenAI & NLP systems by day, and shipping indie vibe projects like Loka and Sangam.'
-url: 'https://prabhu.is-a.dev'
-baseurl: ''
+url: 'https://explorer9.github.io'
+baseurl: '/wiz'
 profilepic: '/images/prabhu.jpg'
 bkimage: '/images/bk1.jpg'
 google_analytics:
