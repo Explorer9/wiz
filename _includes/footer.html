@@ -1,4 +1,14 @@
 <footer class="site-footer">
-  <span>© {{ site.time | date: '%Y' }} Prabhu Cheedalla</span>
-  <span>Built for useful things.</span>
+  <div class="footer-inner">
+    <div class="footer-left">
+      <span class="brand-mark brand-mark--sm">PC</span>
+      <span>© {{ site.time | date: '%Y' }} Prabhu Cheedalla · McKinney, TX</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/{{ site.author.github_username }}" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/{{ site.author.linkedin_username }}" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="{{ site.author.blog_url }}" target="_blank" rel="noopener">Blog</a>
+      <a href="mailto:{{ site.author.email }}">Email</a>
+    </div>
+  </div>
 </footer>

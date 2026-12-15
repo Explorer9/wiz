@@ -1,42 +1,503 @@
 ---
 layout: default
-title: Prabhu Cheedalla | Data Scientist & GenAI Builder
+title: Prabhu Cheedalla — Data Scientist, GenAI & Vibe Builder
 ---
+
 <section class="hero" id="about">
   <div class="hero-copy">
-    <p class="eyebrow"><span class="status-dot"></span> Data scientist · NLP · GenAI</p>
-    <h1>I build AI systems that make complex information <em>usable.</em></h1>
-    <p class="hero-intro">I'm Prabhu Cheedalla, a data scientist at Regions Bank working across retrieval, language, and product. I turn messy knowledge into answers people can trust.</p>
+    <div class="status-pill">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span>Data Scientist @ Regions Bank · Indie Builder</span>
+    </div>
+    <h1>Building AI systems people <em>trust</em> — and vibe projects built to play.</h1>
+    <p class="hero-intro">
+      I'm Prabhu Cheedalla — 5+ years designing NLP and LLM retrieval systems on AWS with compliance-grade accuracy, paired with a builder's itch to ship products from scratch.
+    </p>
     <div class="hero-actions">
-      <a class="button button-dark" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
-      <a class="text-link" href="mailto:{{ site.author.email }}">{{ site.author.email }} <span aria-hidden="true">↗</span></a>
+      <a class="btn btn-primary" href="#vibe-projects">
+        <span>Explore Vibe Projects</span>
+        <span aria-hidden="true">↓</span>
+      </a>
+      <a class="btn btn-ghost" href="#work">
+        <span>Selected Work</span>
+      </a>
+    </div>
+    <div class="hero-metrics" aria-label="Quick highlights">
+      <div class="metric">
+        <strong>5+ yrs</strong>
+        <span>NLP &amp; GenAI</span>
+      </div>
+      <div class="metric">
+        <strong>2 live</strong>
+        <span>Active vibe builds</span>
+      </div>
+      <div class="metric">
+        <strong>AWS · RAG</strong>
+        <span>Enterprise scale</span>
+      </div>
     </div>
   </div>
+
   <div class="hero-aside">
-    <div class="portrait-frame">
-      <img src="{{ site.baseurl }}/images/prabhu.jpg" alt="Portrait of Prabhu Cheedalla">
-      <span class="portrait-label">McKinney, TX<br>Always curious</span>
+    <div class="portrait-card">
+      <div class="portrait-media">
+        <img src="{{ site.baseurl }}/images/prabhu.jpg" alt="Portrait of Prabhu Cheedalla">
+      </div>
+      <div class="portrait-meta">
+        <div>
+          <span class="meta-label">Based in</span>
+          <strong>McKinney, Texas</strong>
+        </div>
+        <div class="portrait-links">
+          <a href="https://github.com/{{ site.author.github_username }}" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+          <a href="https://www.linkedin.com/in/{{ site.author.linkedin_username }}" target="_blank" rel="noopener" aria-label="LinkedIn">IN</a>
+          <a href="{{ site.author.blog_url }}" target="_blank" rel="noopener" aria-label="Blog">WR</a>
+        </div>
+      </div>
     </div>
-    <div class="hero-note">Currently exploring<br><strong>how humans and AI<br>work better together.</strong></div>
+
+    <a class="now-card" href="#vibe-projects">
+      <div class="now-header">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>Currently shipping</span>
+      </div>
+      <p><strong>Loka</strong> (3D real-world map game) &amp; <strong>Sangam</strong> (temple community PWA)</p>
+    </a>
   </div>
 </section>
 
+<section class="section vibe-section" id="vibe-projects">
+  <div class="section-head" data-reveal>
+    <div>
+      <p class="eyebrow">01 / Vibe Projects</p>
+      <h2>What I'm building <em>right now.</em></h2>
+    </div>
+    <p class="section-desc">
+      Independent builds where product instinct, AI-assisted velocity, and curiosity meet — shipped to be explored, not left in a slide deck.
+    </p>
+  </div>
 
+  <div class="vibe-grid">
+    <!-- LOKA -->
+    <article class="vibe-card vibe-card--loka spotlight-card" data-reveal>
+      <div class="vibe-visual vibe-visual--loka" aria-hidden="true">
+        <div class="vibe-hud">
+          <span class="hud-chip"><i class="hud-dot hud-dot--emerald"></i>Endless 3D OSM · Any City</span>
+          <span class="hud-coord">Couch · Live GPS</span>
+        </div>
+        <svg class="vibe-svg" viewBox="0 0 480 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="lokaRoad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#34d399" stop-opacity="0.95"/>
+              <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.9"/>
+            </linearGradient>
+            <radialGradient id="lokaGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#34d399" stop-opacity="0.38"/>
+              <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <!-- Isometric city grid -->
+          <g stroke="currentColor" stroke-opacity="0.14" stroke-width="1">
+            <path d="M40 165 L240 65 L440 165 L240 265 Z"/>
+            <path d="M90 140 L290 240"/>
+            <path d="M140 115 L340 215"/>
+            <path d="M190 90 L390 190"/>
+            <path d="M90 190 L290 90"/>
+            <path d="M140 215 L340 115"/>
+            <path d="M190 240 L390 140"/>
+          </g>
+          <!-- Stylized isometric buildings -->
+          <g opacity="0.88">
+            <polygon points="122,126 146,114 170,126 146,138" fill="#1e293b" stroke="#334155"/>
+            <polygon points="122,126 146,138 146,162 122,150" fill="#0f172a" stroke="#334155"/>
+            <polygon points="170,126 146,138 146,162 170,150" fill="#172033" stroke="#334155"/>
 
+            <polygon points="306,104 334,90 362,104 334,118" fill="#1e293b" stroke="#334155"/>
+            <polygon points="306,104 334,118 334,154 306,140" fill="#0f172a" stroke="#334155"/>
+            <polygon points="362,104 334,118 334,154 362,140" fill="#172033" stroke="#334155"/>
 
-<section class="signal-bar" aria-label="Focus areas">
-  <span>What I work on</span>
-  <div class="signal-list"><span>Retrieval systems</span><i>✳</i><span>Responsible GenAI</span><i>✳</i><span>Conversational analytics</span><i>✳</i><span>Applied NLP</span></div>
+            <!-- Central Charminar-inspired monument -->
+            <circle cx="240" cy="128" r="68" fill="url(#lokaGlow)"/>
+            <polygon points="214,112 240,98 266,112 240,126" fill="#134e4a" stroke="#34d399" stroke-opacity="0.7"/>
+            <polygon points="214,112 240,126 240,152 214,138" fill="#0d3b38" stroke="#34d399" stroke-opacity="0.5"/>
+            <polygon points="266,112 240,126 240,152 266,138" fill="#115e59" stroke="#34d399" stroke-opacity="0.5"/>
+            <!-- Four minarets -->
+            <rect x="215" y="88" width="5" height="26" rx="2" fill="#34d399" fill-opacity="0.85"/>
+            <rect x="260" y="88" width="5" height="26" rx="2" fill="#34d399" fill-opacity="0.85"/>
+            <rect x="237.5" y="78" width="5" height="22" rx="2" fill="#6ee7b7"/>
+            <rect x="237.5" y="102" width="5" height="22" rx="2" fill="#2dd4bf" fill-opacity="0.9"/>
+          </g>
+          <!-- Glowing walked trail -->
+          <path class="loka-trail" d="M74 176 L152 140 L196 162 L240 140 L292 164 L356 132 L404 154" stroke="url(#lokaRoad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+          <!-- Floating treasure gem -->
+          <g class="loka-gem">
+            <polygon points="356,92 367,104 356,118 345,104" fill="#34d399" stroke="#ecfdf5" stroke-width="1.2"/>
+            <circle cx="356" cy="132" r="5" fill="#38bdf8"/>
+            <circle cx="356" cy="132" r="11" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="vibe-body">
+        <div class="card-meta">
+          <span class="badge badge--emerald">Active Build · v2</span>
+          <span class="card-kind">3D Real-World Map Game</span>
+        </div>
+        <h3>Loka</h3>
+        <p>
+          An endless, minimal 3D world streamed from real OpenStreetMap roads, buildings, and street names — walk any city on Earth from your couch or on location with GPS. Turns real streets into a game with daily treasure hunts, fog-of-war exploration, collectible albums, and walk-in 3D shops where local merchants drop in-store rewards that unlock on real visits.
+        </p>
+        <div class="tag-list">
+          <span>Three.js</span>
+          <span>React 19</span>
+          <span>TypeScript</span>
+          <span>OpenFreeMap MVT</span>
+          <span>Local-First PWA</span>
+        </div>
+        <div class="card-actions">
+          <span class="action-status">In active development · Public demo soon</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- SANGAM -->
+    <article class="vibe-card vibe-card--sangam spotlight-card" data-reveal>
+      <div class="vibe-visual vibe-visual--sangam" aria-hidden="true">
+        <div class="vibe-hud">
+          <span class="hud-chip"><i class="hud-dot hud-dot--amber"></i>Live PWA · English &amp; తెలుగు</span>
+          <span class="hud-coord">Vercel · Web Push</span>
+        </div>
+        <svg class="vibe-svg" viewBox="0 0 480 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="sangamGlow" cx="50%" cy="45%" r="55%">
+              <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.34"/>
+              <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="sangamGold" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#fcd34d"/>
+              <stop offset="100%" stop-color="#f97316"/>
+            </linearGradient>
+          </defs>
+          <circle cx="240" cy="112" r="95" fill="url(#sangamGlow)"/>
+          <!-- Concentric mandala rings -->
+          <circle cx="240" cy="116" r="76" stroke="#f59e0b" stroke-opacity="0.18" stroke-dasharray="3 5"/>
+          <circle cx="240" cy="116" r="54" stroke="#fbbf24" stroke-opacity="0.22"/>
+          <!-- Stylized temple gopuram / arch silhouette -->
+          <path d="M240 46 L252 66 L228 66 Z" fill="url(#sangamGold)"/>
+          <rect x="220" y="69" width="40" height="12" rx="2" fill="#f59e0b" fill-opacity="0.78"/>
+          <rect x="208" y="84" width="64" height="14" rx="2" fill="#ea580c" fill-opacity="0.72"/>
+          <path d="M196 101 H284 V168 H258 V136 C258 126 250 118 240 118 C230 118 222 126 222 136 V168 H196 V101 Z" fill="#1c1917" stroke="#f59e0b" stroke-opacity="0.65" stroke-width="1.4"/>
+          <circle cx="240" cy="144" r="7" fill="#fcd34d"/>
+          <!-- Floating live feed chips -->
+          <g>
+            <rect x="48" y="88" width="118" height="36" rx="8" fill="#1c1917" fill-opacity="0.9" stroke="#f59e0b" stroke-opacity="0.35"/>
+            <circle cx="64" cy="106" r="4" fill="#fbbf24"/>
+            <rect x="76" y="100" width="70" height="4" rx="2" fill="#fef3c7" fill-opacity="0.8"/>
+            <rect x="76" y="109" width="48" height="3" rx="1.5" fill="#fde68a" fill-opacity="0.45"/>
+
+            <rect x="314" y="120" width="122" height="36" rx="8" fill="#1c1917" fill-opacity="0.9" stroke="#f97316" stroke-opacity="0.35"/>
+            <circle cx="330" cy="138" r="4" fill="#fb923c"/>
+            <rect x="342" y="132" width="74" height="4" rx="2" fill="#ffedd5" fill-opacity="0.8"/>
+            <rect x="342" y="141" width="52" height="3" rx="1.5" fill="#fed7aa" fill-opacity="0.45"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="vibe-body">
+        <div class="card-meta">
+          <span class="badge badge--amber">Live · Public Pilot</span>
+          <span class="card-kind">Temple Community &amp; Updates PWA</span>
+        </div>
+        <h3>Sangam</h3>
+        <p>
+          Stay close to your temples. A bilingual (English &amp; Telugu) mobile-first PWA bridging local Hindu temples and devotees — with verified timings, festival schedules, an interactive Discover map, daily Panchang &amp; spiritual tools, and a maintainer dashboard for moderated Q&amp;A, seva signups, Web Push alerts, and printable scan-to-follow QR posters.
+        </p>
+        <div class="tag-list">
+          <span>React 18</span>
+          <span>Supabase</span>
+          <span>Leaflet</span>
+          <span>English &amp; Telugu</span>
+          <span>Web Push</span>
+          <span>PWA</span>
+        </div>
+        <div class="card-actions">
+          <a class="action-primary" href="https://darmic-harmony.vercel.app" target="_blank" rel="noopener">
+            Open Sangam <span aria-hidden="true">↗</span>
+          </a>
+          <span class="action-status">Private repo · Live on Vercel</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- FOCUS LAUNCHER + TUBEMUSIC -->
+    <article class="vibe-card vibe-card--wide spotlight-card" data-reveal>
+      <div class="vibe-wide-copy">
+        <div class="card-meta">
+          <span class="badge badge--indigo">Personal Lab · Android</span>
+          <span class="card-kind">Everyday Utility Builds</span>
+        </div>
+        <h3>Focus Launcher + TubeMusic</h3>
+        <p>
+          Independent Kotlin Android builds where product instinct meets engineering — distraction-free phone launching and personal music listening designed around intentional attention instead of algorithmic noise.
+        </p>
+      </div>
+      <div class="vibe-wide-side">
+        <div class="tag-list">
+          <span>Kotlin</span>
+          <span>Android</span>
+          <span>Intentional UX</span>
+        </div>
+        <div class="card-actions">
+          <a class="action-primary" href="https://github.com/Explorer9/focus-launcher" target="_blank" rel="noopener">
+            Focus Launcher <span aria-hidden="true">↗</span>
+          </a>
+          <a class="action-secondary" href="https://github.com/Explorer9/tubemusic" target="_blank" rel="noopener">
+            TubeMusic <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </article>
+  </div>
 </section>
 
+<section class="section work-section" id="work">
+  <div class="section-head" data-reveal>
+    <div>
+      <p class="eyebrow">02 / Selected Work</p>
+      <h2>Enterprise AI &amp; <em>applied</em> research.</h2>
+    </div>
+    <p class="section-desc">
+      Production retrieval systems, conversational intelligence, and published ML work where accuracy, explainability, and real-world stakes matter.
+    </p>
+  </div>
 
+  <div class="work-grid">
+    <article class="work-card work-card--featured spotlight-card" data-reveal>
+      <div class="card-meta">
+        <span class="card-index">01</span>
+        <span class="card-kind">Regions Bank · Enterprise GenAI</span>
+      </div>
+      <h3>GenAI Search &amp; Q&amp;A with Compliance Guardrails</h3>
+      <p>
+        Engineered an AWS-powered RAG application (Kendra &amp; Bedrock) enabling contact center associates to retrieve servicing procedures and troubleshooting steps live mid-call. Built automated knowledge ingestion pipelines and a custom Python + LLM-aware disclosure-control layer to guarantee exact accuracy for legally mandated content.
+      </p>
+      <div class="tag-list">
+        <span>AWS Kendra</span>
+        <span>Amazon Bedrock</span>
+        <span>RAG</span>
+        <span>Disclosure Controls</span>
+        <span>Python</span>
+      </div>
+    </article>
 
+    <article class="work-card spotlight-card" data-reveal>
+      <div class="card-meta">
+        <span class="card-index">02</span>
+        <span class="card-kind">Regions Bank · NLP &amp; Analytics</span>
+      </div>
+      <h3>Voice of Customer (VoC) Platform</h3>
+      <p>
+        Architected an end-to-end VoC platform unifying speech and text data across digital and internal channels. Combined BERT, semantic search, custom NER, and Bayesian trend detection so leaders can spot pain points early and lift CSAT.
+      </p>
+      <div class="tag-list">
+        <span>BERT</span>
+        <span>Custom NER</span>
+        <span>Semantic Search</span>
+        <span>Bayesian Stats</span>
+      </div>
+    </article>
 
-<section class="work-section" id="work">
-  <div class="section-heading"><p class="eyebrow">01 / Selected work</p><h2>From raw data<br>to real decisions.</h2><p>Projects that sit at the intersection of language, systems, and human judgment.</p></div>
-  <div class="project-grid">
-    <article class="project-card project-featured"><div class="project-top"><span class="project-index">01</span><span class="project-kind">Enterprise AI · Current</span></div><h3>GenAI search &amp; Q&amp;A</h3><p>Designed an AWS-powered retrieval experience that helps contact center associates find servicing procedures and troubleshooting steps in real time.</p><div class="tag-row"><span>AWS Kendra</span><span>Bedrock</span><span>RAG</span><span>Compliance</span></div><div class="project-arrow" aria-hidden="true">↗</div></article>
-    <article class="project-card project-warm"><div class="project-top"><span class="project-index">02</span><span class="project-kind">NLP · Analytics</span></div><h3>Voice of Customer</h3><p>Built an end-to-end platform combining speech and text signals to surface customer pain points and spot emerging trends.</p><div class="tag-row"><span>BERT</span><span>NER</span><span>Semantic search</span></div><div class="project-arrow" aria-hidden="true">↗</div></article>
-    <article class="project-card project-blue"><div class="project-top"><span class="project-index">03</span><span class="project-kind">Research · Computer vision</span></div><h3>GaitVision</h3><p>Real-time extraction of gait parameters using a residual attention network, with applications in gait analysis and accessibility.</p><div class="tag-row"><span>Deep learning</span><span>Vision</span><span>Publication</span></div><a class="card-link" href="https://github.com/Explorer9" target="_blank" rel="noopener">View research <span aria-hidden="true">↗</span></a></article>
+    <article class="work-card spotlight-card" data-reveal>
+      <div class="card-meta">
+        <span class="card-index">03</span>
+        <span class="card-kind">Published Research · Computer Vision</span>
+      </div>
+      <h3>GaitVision</h3>
+      <p>
+        <em>Real-Time Extraction of Gait Parameters Using Residual Attention Network</em> — deep learning vision research for real-time gait analysis with clinical and accessibility applications.
+      </p>
+      <div class="tag-list">
+        <span>Residual Attention</span>
+        <span>PyTorch</span>
+        <span>Computer Vision</span>
+        <span>Publication</span>
+      </div>
+      <a class="inline-link" href="https://github.com/Explorer9/Pose-estimation-using-R-CNN-" target="_blank" rel="noopener">
+        View vision repo <span aria-hidden="true">↗</span>
+      </a>
+    </article>
 
-<article class="project-card project-blue"><div class="project-top"><span>05</span><span>Applied ML · Open project</span></div><h3>Forest cover prediction</h3><p>Modeled land topography and cartographic characteristics to predict suitable forest-cover types for timber, government, and environmental use cases.</p><div class="tag-row"><span>Python</span><span>Classification</span><span>Analytics</span></div><a class="card-link" href="https://github.com/Explorer9/forest-cover-type-prediction" target="_blank" rel="noopener">Open repository ↗</a></article><article class="project-card project-warm"><div class="project-top"><span>06</span><span>Builder mode · Personal</span></div><h3>Focus Launcher + TubeMusic</h3><p>Independent Android builds where product instinct meets engineering: intentional attention, music, friction, reading, and everyday utility.</p><div class="tag-row"><span>Android</span><span>Kotlin</span><span>Wantrepreneur energy</span></div><a class="card-link" href="https://github.com/Explorer9/focus-launcher" target="_blank" rel="noopener">See the builds ↗</a></article></div></section><section class="about-section"><div class="section-heading"><p class="eyebrow">02 / The through-line</p><h2>Curiosity, with<br>production manners.</h2></div><div class="about-copy"><p class="large-copy">I like the part of AI work where the demo ends and the questions get interesting: Can people find the right answer? Can we explain why it appeared? Can the system stay accurate when the stakes are high?</p><p>Over five years across banking, conversational analytics, and machine learning, I have worked from ingestion and transformation through retrieval tuning, prompt design, evaluation, and deployment. I also bring an entrepreneurial, wantrepreneurial streak: I keep building small products because the fastest way to understand a problem is to try making something people might actually use.</p><div class="about-links"><a href="https://www.linkedin.com/in/prabhu-cheedalla-000b45ba" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/Explorer9" target="_blank" rel="noopener">GitHub ↗</a><a href="https://eyesofexperience.wordpress.com/" target="_blank" rel="noopener">Writing ↗</a></div></div></section><section class="experience-section"><div class="section-heading"><p class="eyebrow">03 / Experience</p><h2>A timeline of<br>useful questions.</h2></div><div class="experience-list"><div class="experience-item"><span>2022 — now</span><div><h3>Data Scientist <small>Regions Bank</small></h3><p>GenAI search, RAG, disclosure controls, knowledge pipelines, and Voice of Customer.</p></div></div><div class="experience-item"><span>2021 — 2022</span><div><h3>Developer <small>Tata Consultancy Services · Citi Bank</small></h3><p>Conversational analytics and intent improvement for a customer-facing chatbot.</p></div></div><div class="experience-item"><span>2019 — 2021</span><div><h3>MS, Data Science <small>University of North Texas</small></h3><p>Statistics, machine learning, NLP, and applied research.</p></div></div></div></section><section class="closing-section"><p class="eyebrow">Have a hard problem?</p><h2>Let's make the<br>next useful thing.</h2><a class="button button-dark" href="mailto:cheedallaprabhu@gmail.com">Start a conversation ↗</a></section>
+    <article class="work-card spotlight-card" data-reveal>
+      <div class="card-meta">
+        <span class="card-index">04</span>
+        <span class="card-kind">Open Source · Applied ML</span>
+      </div>
+      <h3>Forest Cover Type Prediction</h3>
+      <p>
+        Modeled land topography and cartographic characteristics to predict suitable forest-cover types for environmental, government, and land-management use cases.
+      </p>
+      <div class="tag-list">
+        <span>Python</span>
+        <span>Classification</span>
+        <span>Cartographic ML</span>
+      </div>
+      <a class="inline-link" href="https://github.com/Explorer9/forest-cover-type-prediction" target="_blank" rel="noopener">
+        Open repository <span aria-hidden="true">↗</span>
+      </a>
+    </article>
+  </div>
+</section>
+
+<section class="section experience-section" id="experience">
+  <div class="experience-layout">
+    <div class="experience-intro" data-reveal>
+      <p class="eyebrow">03 / Experience</p>
+      <h2>A timeline of <em>useful</em> questions.</h2>
+      <p>
+        I like the part of AI work where the demo ends and the hard questions start: Can people find the right answer? Can we explain why it appeared? Can it hold up when the stakes are real?
+      </p>
+      <a class="inline-link" href="https://www.linkedin.com/in/{{ site.author.linkedin_username }}" target="_blank" rel="noopener">
+        Full LinkedIn profile <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+
+    <div class="timeline" data-reveal>
+      <div class="timeline-item">
+        <span class="timeline-date">Apr 2022 — Present</span>
+        <div class="timeline-content">
+          <h3>Data Scientist <span class="timeline-org">Regions Bank</span></h3>
+          <p>
+            Designing enterprise GenAI search &amp; Q&amp;A on AWS (Kendra, Bedrock), automated knowledge ingestion pipelines, compliance disclosure controls, and an end-to-end Voice of Customer NLP platform.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <span class="timeline-date">Jul 2021 — Apr 2022</span>
+        <div class="timeline-content">
+          <h3>Developer <span class="timeline-org">Tata Consultancy Services · Client: Citi Bank</span></h3>
+          <p>
+            Conversational analytics using NLTK, spaCy, PyTorch, and BERT to identify chatbot blind spots, design new intent flows, and improve containment.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <span class="timeline-date">Jun 2021 — Jul 2021</span>
+        <div class="timeline-content">
+          <h3>Data Analytics Intern <span class="timeline-org">Regions Bank</span></h3>
+          <p>
+            Contact center innovation — applied topic modeling and transformer-based NLP to analyze chat transcripts and improve bot containment rates.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <span class="timeline-date">Jan 2021 — Apr 2021</span>
+        <div class="timeline-content">
+          <h3>Machine Learning Intern <span class="timeline-org">DataReady DFW</span></h3>
+          <p>
+            Applied machine learning engineering in the Dallas-Fort Worth Metroplex.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="credentials-grid" data-reveal>
+    <div class="credential-card">
+      <span class="credential-label">Education · 2019–2021</span>
+      <h3>M.S., Data Science</h3>
+      <p>University of North Texas</p>
+    </div>
+    <div class="credential-card">
+      <span class="credential-label">Education · 2015–2019</span>
+      <h3>B.Tech, Electronics &amp; Communications</h3>
+      <p>Anurag Group of Institutions</p>
+    </div>
+    <div class="credential-card">
+      <span class="credential-label">Honors &amp; Publication</span>
+      <h3>GaitVision · Hackathon Winner</h3>
+      <p>Smart City Hackathon · Ideation Contest Winner</p>
+    </div>
+  </div>
+</section>
+
+<section class="section skills-section" id="skills">
+  <div class="section-head" data-reveal>
+    <div>
+      <p class="eyebrow">04 / Toolkit &amp; Ethos</p>
+      <h2>What I reach for when it <em>matters.</em></h2>
+    </div>
+    <p class="section-desc">
+      Full-pipeline fluency from raw ingestion and retrieval tuning to shipping interactive products.
+    </p>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill-card spotlight-card" data-reveal>
+      <span class="skill-num">01</span>
+      <h3>GenAI &amp; Language</h3>
+      <div class="tag-list">
+        <span>Prompt Engineering</span>
+        <span>LLMs</span>
+        <span>RAG</span>
+        <span>Transformers</span>
+        <span>BERT</span>
+        <span>Semantic Search</span>
+        <span>Custom NER</span>
+        <span>Topic Modeling</span>
+        <span>Classification</span>
+      </div>
+    </div>
+
+    <div class="skill-card spotlight-card" data-reveal>
+      <span class="skill-num">02</span>
+      <h3>Cloud &amp; Shipping</h3>
+      <div class="tag-list">
+        <span>Python</span>
+        <span>PyTorch</span>
+        <span>AWS Kendra</span>
+        <span>Amazon Bedrock</span>
+        <span>spaCy &amp; NLTK</span>
+        <span>Data Pipelines</span>
+        <span>React &amp; TypeScript</span>
+        <span>Three.js</span>
+        <span>Supabase</span>
+        <span>Kotlin</span>
+      </div>
+    </div>
+
+    <div class="skill-card skill-card--accent" data-reveal>
+      <span class="skill-num">03</span>
+      <h3>Still a wantrepreneur.</h3>
+      <p>
+        I've always had an itch to build something of my own — something useful, thoughtfully engineered, and close enough to real people that the problem keeps teaching me. Vibe projects are how I practice that instinct every week.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section contact-section" id="contact" data-reveal>
+  <div class="contact-card">
+    <p class="eyebrow">05 / Say Hello</p>
+    <h2>Have a hard AI problem — or a <em>weird</em> product idea?</h2>
+    <p class="contact-copy">
+      Always happy to talk enterprise GenAI, retrieval systems, or indie vibe builds.
+    </p>
+    <div class="contact-actions">
+      <a class="btn btn-primary" href="mailto:{{ site.author.email }}">
+        <span>{{ site.author.email }}</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+      <button class="btn btn-ghost" type="button" id="copy-email" data-email="{{ site.author.email }}">
+        <span class="copy-label">Copy email</span>
+      </button>
+    </div>
+    <div class="contact-links">
+      <a href="https://www.linkedin.com/in/{{ site.author.linkedin_username }}" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com/{{ site.author.github_username }}" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="{{ site.author.blog_url }}" target="_blank" rel="noopener">Writing ↗</a>
+    </div>
+  </div>
+</section>

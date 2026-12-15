@@ -1,7 +1,7 @@
 # Site settings
-title: 'Prabhu Cheedalla | Data Scientist & GenAI Builder'
-description: Data scientist building retrieval systems, responsible GenAI, and applied NLP products.
-url: 'https://explorer9.github.io/'
+title: 'Prabhu Cheedalla — Data Scientist, GenAI & Vibe Builder'
+description: 'Data Scientist at Regions Bank building enterprise GenAI & NLP systems by day, and shipping indie vibe projects like Loka and Sangam.'
+url: 'https://explorer9.github.io'
 baseurl: '/wiz'
 profilepic: '/images/prabhu.jpg'
 bkimage: '/images/bk1.jpg'
@@ -9,13 +9,12 @@ google_analytics:
 font_awesome:
 
 author:
-  name: 'Prabhu chaitanya cheedalla'
+  name: 'Prabhu Cheedalla'
   email: cheedallaprabhu@gmail.com
-  twitter_username: 
-#  facebook_username: joshgerdes
-  github_username:  explorer9
-  linkedin_username:  prabhu-cheedalla-000b45ba
-  #meetup_name: Azure-Meetup-Rostock-MV
+  twitter_username:
+  github_username: Explorer9
+  linkedin_username: prabhu-cheedalla-000b45ba
+  blog_url: https://eyesofexperience.wordpress.com/
 
 # Build settings
 destination: _site
@@ -34,5 +33,3 @@ kramdown:
 
 #plugins: ['jekyll-paginate']
 exclude: ['README.md', 'screenshot-overview.png']
-
-theme: jekyll-theme-cayman
